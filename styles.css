@@ -1023,6 +1023,10 @@ footer {
     flex-direction: column;
   }
   
+  .books-section {
+    padding: 5rem 0;
+  }
+
   .books-grid {
     grid-template-columns: 1fr;
     gap: 2rem;
