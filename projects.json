@@ -1,5 +1,37 @@
 [
   {
+    "id": "zerotot",
+    "title": "ZeroTOT",
+    "description": "An automated Transient Occupancy Tax (TOT) zero-filing copilot for California short-term rental and Airbnb hosts, streamlining quarterly zero-tax reconciliation returns, calculations, and compliance records.",
+    "techStack": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "category": "Apps",
+    "featured": true,
+    "githubUrl": "#",
+    "liveUrl": "https://zerotot.vercel.app/",
+    "imageUrl": ""
+  },
+  {
+    "id": "ledger-and-care",
+    "title": "Ledger & Care",
+    "description": "A transparent revenue and medical billing review platform for independent physician practices that screens billing exports with explicit rules to prioritize follow-up using traceable evidence.",
+    "techStack": [
+      "React",
+      "TypeScript",
+      "Vite",
+      "Replit"
+    ],
+    "category": "Apps",
+    "featured": true,
+    "githubUrl": "#",
+    "liveUrl": "https://ledgercare.replit.app/",
+    "imageUrl": ""
+  },
+  {
     "id": "pantrypro",
     "title": "PantryPro",
     "description": "An intent-driven culinary curation engine turning pantry leftovers into pro-grade cuisine with semantic recipe matching, chef techniques, and hands-free cooking mode.",
